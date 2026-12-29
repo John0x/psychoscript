@@ -5,9 +5,8 @@
 /// `std.sys.*` OS-backed `ps.run*`, `psychoscript.ffi` for the C11 shared library,
 /// and `psychoscript-cli` for the command-line runner.
 Package {
-    name: "psychoscript"
+    name: "ps"
     src: "src"
-    deps: [Dep { name: "regex", caps: [] }]
-    caps: []
-    test_caps: [.Clock]
+    deps: [Dep { name: "regex", source: .Git { url: "https://github.com/John0x/blood.git", rev: "4d2955b38f88ade0a40eafd3507bab0dfb52cb5b", path: "pkg/regex" }, caps: [] }]
+    caps: [.Clock]
 }
