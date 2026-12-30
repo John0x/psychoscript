@@ -7,6 +7,6 @@
 Package {
     name: "ps"
     src: "src"
-    deps: [Dep { name: "regex", source: .Git { url: "https://github.com/John0x/blood.git", rev: "4d2955b38f88ade0a40eafd3507bab0dfb52cb5b", path: "pkg/regex" }, caps: [] }]
+    deps: [Dep { name: "regex", source: .Git { url: "https://github.com/John0x/blood.git", rev: "9b67bb564a77777da3eb31245cc3e3503ee9ad3c", path: "pkg/regex" }, caps: [] }]
     caps: [.Clock]
 }
